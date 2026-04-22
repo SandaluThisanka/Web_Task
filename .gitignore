@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+
+# .NET
+**/bin/
+**/obj/
+
+# IDE
+.vscode/
+*.user
+*.suo
+
+# Env
+.env
+.env.*
+!.env.example

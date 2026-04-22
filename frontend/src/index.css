@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f4f4ef;
+  --ink: #1f2937;
+  --line: #4b5563;
+  --panel: #f8f8f3;
+  --head: #e5e7eb;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(31, 41, 55, 0.06) 1px, transparent 1px),
+    linear-gradient(rgba(31, 41, 55, 0.06) 1px, transparent 1px),
+    var(--canvas);
+  background-size: 24px 24px, 24px 24px, auto;
+  font-family: "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+}
+
+.app-shell {
+  border: 2px solid var(--line);
+  background: var(--panel);
+}
+
+.panel-header {
+  border-bottom: 2px solid var(--line);
+  background: var(--head);
+}
+
+.grid-table th,
+.grid-table td {
+  border: 1px solid var(--line);
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
